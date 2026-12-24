@@ -1,0 +1,3 @@
+opencv-python
+pygame==2.6.1
+numpy
